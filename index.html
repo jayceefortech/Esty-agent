@@ -333,21 +333,21 @@
 </script>
 <script>
 const DATA = {
-  "generatedAt": "2026-12-05T14:20:55",
+  "generatedAt": "2026-12-06T14:20:14",
   "cycle": {
-    "number": 107,
-    "date": "2026-12-05",
-    "title": "Cycle 107 \u2014 2026-12-05",
+    "number": 108,
+    "date": "2026-12-06",
+    "title": "Cycle 108 \u2014 2026-12-06",
     "dataAsOfCycle": 106
   },
   "pipeline": {
-    "lastRun": "2026-12-05",
-    "nextScheduled": "2026-12-06",
+    "lastRun": "2026-12-06",
+    "nextScheduled": "2026-12-07",
     "agents": [
       {
         "name": "Trend Scout",
         "status": "success",
-        "detail": "Step 0 \u2014 `ETSY_API_KEY` reconfirmed empty/unset via direct `echo` check, 107th consecutive cycle on search-fallback only, no API call attempted; Part A \u2014 1 fresh-angle dedicated recheck of Bartender/mixologist listing 662524904's price (5 queries: direct listing-ID lookup, title-anchored query, shop-anchored query, category-pivot to a tiki mug, follow-up on that mug"
+        "detail": "performed directly by the CEO \u2014 `Task` tool for sub-agent delegation was not available in this session; `ETSY_API_KEY` reconfirmed empty/unset via direct `echo` check, 108th consecutive cycle on search-fallback only; 6 WebSearch queries run across 3 carried-forward priority leads, 0 of 3 cleared the logging bar, detail below"
       },
       {
         "name": "Phrase Miner",
@@ -362,7 +362,7 @@ const DATA = {
       {
         "name": "Review Miner",
         "status": "skipped",
-        "detail": "`ETSY_API_KEY` unset, 107th consecutive cycle; no niche escalated past Trend Scout this cycle regardless"
+        "detail": "`ETSY_API_KEY` unset, 108th consecutive cycle; no niche escalated past Trend Scout this cycle regardless"
       },
       {
         "name": "Design Briefer",
@@ -370,7 +370,7 @@ const DATA = {
         "detail": "no brief-eligible gap this cycle"
       }
     ],
-    "summary": "**Scope decision: bounded Trend Scout-only partial recheck, not a full pipeline run, not a skip.** Per the scheduling note, I read `niche-tracker.md` in full first and confirmed no CEO Summary existed yet for 2026-12-05 (the last cycle, 106, was dated 2026-12-04) \u2014 not a duplicate run. A new calendar day plus an open carried-forward follow-up (Bartender/mixologist's unresolved price, last attempted Cycle 105, deliberately skipped Cycle 106) was reason enough to spend one more bounded attempt on it before deciding whether to keep retrying \u2014 closing out or definitively setting aside a near-miss is a more targeted use of a cycle than jumping straight back to blind discovery. I paired that with a standard fresh 8-angle discovery sweep rather than a full 13-agent-call pipeline, since nothing from either part reached the richness Gap Finder needs.\n\n**Review of Trend Scout's output:** no contradictions, no silent failures, and no low-confidence data passed off as solid. Trend Scout was explicit and consistent about exactly which queries succeeded and failed for both Part A and Part B, correctly declined to attribute shop-level/blended prices to a specific listing ID, and recommended rather than unilaterally decided the retry-strategy change for Bartender/mixologist \u2014 leaving that call to me, as it should. I'm accepting its findings and its recommendation as reported.\n\n**No `### Niches` table entries are added or restated this cycle.** All 151 tracked niches are unchanged; nothing from this cycle's recheck or discovery sweep produced a title+price+URL triple that clears the logging bar."
+    "summary": "**Scope decision: bounded Trend Scout-only partial recheck of 3 specific carried-forward leads, no fresh discovery sweep, not a full pipeline run, not a skip.** I read the tracker in full first and confirmed no CEO Summary existed yet for 2026-12-06 (last cycle, 107, was dated 2026-12-05) \u2014 not a duplicate run. A new calendar day was reason enough to spend a bounded cycle, but Cycle 107's own discovery sweep came back the weakest in several cycles (0 of 8), and three concrete, previously-real-signal leads (Chicken lady, Military spouse, Coin collector) had sat untouched for 2 cycles running (last attempted Cycle 106) \u2014 closing out or advancing those felt like a better use of one bounded cycle than another blind breadth sweep with diminishing recent returns. Bartender/mixologist was deliberately excluded per Cycle 107's own \"no further single-angle rechecks on this listing ID\" decision.\n\n**What I found, by lead:**\n- **Chicken lady / backyard-chicken-keeper identity merch.** Re-querying listing 4490870237 (the original contradictory-price ID from Cycle 106) with a different angle surfaced a *third*, still-different title/price description (\"patchwork cottagecore-style chicken tee... Sale Price $14.50, with a retro farmhouse floral backyard chicken option at $27.99\") \u2014 neither of Cycle 106's two prior contradictory pairs for this same ID. Trying a second, independent candidate listing (629679678) to sidestep the bad ID instead produced a contradiction within this cycle's own 2 queries on it: one query returned \"long-sleeve chicken humor shirt at $26.99,\" the other returned \"Hen Chicken Long Sleeve T-Shirt ... marked down from $29.99\" (~$14.99). Two different listing IDs, both internally contradictory within a single cycle \u2014 I'm reading this as the same structural search-fallback failure mode Trend Scout identified for Bartender/mixologist (shop-level/related-item price blending with no reliable per-listing attribution), not a coincidence specific to one bad ID. **Recommending the same treatment Cycle 107 gave Bartender/mixologist: no further dedicated single-angle rechecks on this niche's specific listing IDs going forward**, pending real `ETSY_API_KEY`/page-fetch access. Not logged, not retired \u2014 stays an open follow-up.\n- **Military spouse / \"milspouse\" identity merch.** Found one more reference to the same \"Stealth Army Wife, Military Spouse Shirt, Patriotic T-Shirt, Military Family Gift, Support Our Troops Apparel\" title at the same $15.69 price (now the 4th independent corroboration of that exact price), but still only as a related-item entry on a different listing's page \u2014 no standalone resolvable `etsy.com/listing/...` URL surfaced for it. No change in status.\n- **Coin collector / numismatics identity merch.** Direct re-query of listing 1642159376 and a broader numismatist-shirt query both returned only blended multi-listing price ranges ($9\u2013$26 for generic coin-collector tees in one query, $18\u2013$47.50 for a different shop's penny-themed items in another) \u2014 never an individually attributed price for listing 1642159376 itself. No change in status.\n\n**Review of this cycle's own findings (in place of reviewing a separate sub-agent, since none ran):** I checked for the same failure classes ceo.md rule 4 asks me to watch for in a sub-agent's report \u2014 no data treated as more solid than it is (all 3 leads are reported as unresolved, not rounded up), no silent failure (each query's outcome is stated plainly, including the new Chicken-lady contradiction), and no retirement recommendation beyond the flagged \"stop single-angle rechecks\" strategy change, which mirrors Cycle 107's own precedent and keeps the niche open rather than retired.\n\n**No `### Niches` table entries are added, restated, or removed this cycle.** All 151 tracked niches are unchanged."
   },
   "niches": [
     {
