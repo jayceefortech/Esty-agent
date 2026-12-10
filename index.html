@@ -333,36 +333,36 @@
 </script>
 <script>
 const DATA = {
-  "generatedAt": "2026-12-09T14:22:16",
+  "generatedAt": "2026-12-10T14:21:09",
   "cycle": {
-    "number": 111,
-    "date": "2026-12-09",
-    "title": "Cycle 111 \u2014 2026-12-09",
-    "dataAsOfCycle": null
+    "number": 112,
+    "date": "2026-12-10",
+    "title": "Cycle 112 \u2014 2026-12-10",
+    "dataAsOfCycle": 111
   },
   "pipeline": {
-    "lastRun": "2026-12-09",
-    "nextScheduled": "2026-12-10",
+    "lastRun": "2026-12-10",
+    "nextScheduled": "2026-12-11",
     "agents": [
       {
         "name": "Trend Scout",
         "status": "success",
-        "detail": "`ETSY_API_KEY` reconfirmed empty/unset via direct environment check, 111th consecutive cycle on search-fallback only, no API call attempted; Part A \u2014 dedicated follow-ups on 3 carried-forward leads: Notary public mug/sticker pass found a real shop-level mug claim but no resolvable individual listing (unchanged, 1/1 categories"
+        "detail": "Step 0 \u2014 `ETSY_API_KEY` reconfirmed empty/unset via direct `echo` check, 112th consecutive cycle on search-fallback only, no API call attempted; Part A \u2014 fresh-angle dedicated follow-ups on Notary public mug (3 queries, same shop-level claim reconfirmed, no individual listing resolved"
       },
       {
         "name": "Phrase Miner",
         "status": "skipped",
-        "detail": "nothing cleared the escalation bar \u2014 new/updated niches remain below the formula-extraction threshold"
+        "detail": "nothing cleared the escalation bar"
       },
       {
         "name": "Gap Finder",
         "status": "skipped",
-        "detail": "no niche this cycle reached the richness Gap Finder needs"
+        "detail": "nothing cleared the escalation bar"
       },
       {
         "name": "Review Miner",
         "status": "skipped",
-        "detail": "`ETSY_API_KEY` unset, 111th consecutive cycle; no niche escalated past Trend Scout this cycle regardless"
+        "detail": "`ETSY_API_KEY` unset, 112th consecutive cycle; no niche escalated past Trend Scout this cycle regardless"
       },
       {
         "name": "Design Briefer",
@@ -370,7 +370,7 @@ const DATA = {
         "detail": "no brief-eligible gap this cycle"
       }
     ],
-    "summary": ""
+    "summary": "**Scope decision: bounded Trend Scout-only partial recheck, not a full pipeline run, not a skip.** Per today's scheduling note, I read `niche-tracker.md` in full first and confirmed no CEO Summary existed yet for 2026-12-10 (the last cycle, 111, was dated 2026-12-09) \u2014 not a duplicate run. A new calendar day plus 3 open carried-forward real-but-incomplete leads from Cycle 111 (Notary public mug, Metal detecting, Scuba diver) was reason enough to spend one more bounded attempt resolving or closing them out before the next discovery sweep, same judgment this pipeline applied to Bartender/mixologist in Cycles 105/107. I paired that with a standard fresh 8-angle discovery sweep rather than a full 13-agent-call pipeline, since nothing from either part reached the richness Gap Finder needs \u2014 no niche this cycle produced a cross-category pattern or a gap-eligible intersection.\n\n**Review of Trend Scout's output:** no contradictions, no silent failures, and no low-confidence data passed off as solid. Trend Scout was explicit about exactly which queries succeeded and failed for both Part A and Part B, correctly declined to count sidebar-only/shop-level/mismatched-identity findings as resolved listings, and recommended rather than unilaterally decided the retry-strategy change for all 3 Part A leads \u2014 leaving that call to me, as it should. I'm accepting its findings and its recommendation as reported. One thing I checked specifically: Trend Scout flagged the Notary public \"Funny Notary Public T-Shirt\" listing's NOK-denominated price as a side finding already captured in the existing tracker row (not a new data point) \u2014 correct, that listing and its NOK price are already logged under Notary public from Cycle 110; no duplicate entry needed.\n\n**No `### Niches` table entries are added or restated this cycle.** All 155 tracked niches are unchanged; nothing from this cycle's recheck or discovery sweep produced a title+price+URL triple that clears the logging bar."
   },
   "niches": [
     {
