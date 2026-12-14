@@ -333,21 +333,21 @@
 </script>
 <script>
 const DATA = {
-  "generatedAt": "2026-12-13T14:19:50",
+  "generatedAt": "2026-12-14T14:19:52",
   "cycle": {
-    "number": 115,
-    "date": "2026-12-13",
-    "title": "Cycle 115 \u2014 2026-12-13",
+    "number": 116,
+    "date": "2026-12-14",
+    "title": "Cycle 116 \u2014 2026-12-14",
     "dataAsOfCycle": 111
   },
   "pipeline": {
-    "lastRun": "2026-12-13",
-    "nextScheduled": "2026-12-14",
+    "lastRun": "2026-12-14",
+    "nextScheduled": "2026-12-15",
     "agents": [
       {
         "name": "Trend Scout",
         "status": "success",
-        "detail": "Step 0 \u2014 `ETSY_API_KEY` reconfirmed empty/unset via direct `echo` check, 115th consecutive cycle on search-fallback only, no API call attempted; fresh 8-angle discovery sweep \u2014 Truck driver, HVAC technician, Phlebotomist, Massage therapist, Geocaching, Model train/railroad, Home cheese-making, Falconry \u2014 read full 155-niche tracker table first to dedup; 0 of 8 cleared the logging bar, 1 of 8 (Phlebotomist"
+        "detail": "Step 0 \u2014 `ETSY_API_KEY` reconfirmed empty/unset via direct `echo` check, 116th consecutive cycle on search-fallback only, no API call attempted; fresh 8-angle discovery sweep \u2014 Beekeeper, Mushroom forager, Arborist, Pest control technician, Zookeeper, Aquarist/reef-keeper, Farrier, Locksmith (2 of CEO's original 8 suggestions swapped out as already-tried duplicates before searching"
       },
       {
         "name": "Phrase Miner",
@@ -362,7 +362,7 @@ const DATA = {
       {
         "name": "Review Miner",
         "status": "skipped",
-        "detail": "`ETSY_API_KEY` unset, 115th consecutive cycle; no niche escalated past Trend Scout this cycle regardless"
+        "detail": "`ETSY_API_KEY` unset, 116th consecutive cycle; no niche escalated past Trend Scout this cycle regardless"
       },
       {
         "name": "Design Briefer",
@@ -370,7 +370,7 @@ const DATA = {
         "detail": "no brief-eligible gap this cycle"
       }
     ],
-    "summary": "**Scope decision: bounded Trend Scout-only partial recheck, not a full pipeline run, not a skip.** Per today's scheduling note, I read `niche-tracker.md` in full first and confirmed no CEO Summary existed yet for 2026-12-13 (the last cycle, 114, was dated 2026-12-12) \u2014 not a duplicate run. I judged that re-running Cycle 114's flagged priority leads with the identical WebSearch-only method would not meaningfully change anything this cycle \u2014 114's own notes explicitly diagnosed each of them (Network Admin mug, Roller derby, Calligraphy, Birdwatcher's 3rd category) as needing real API/page-fetch access rather than another search pass, and 3 prior cycles (112-114) of repeating this method on carried-forward leads had already produced 0 new niches. A new calendar day still justified running Trend Scout, but I redirected that budget to genuinely fresh ground (a new 8-angle discovery sweep) instead of a 4th straight repeat of leads already diagnosed as method-exhausted, since nothing from either part was likely to reach the richness Gap Finder needs regardless.\n\n**Review of Trend Scout's output:** no contradictions, no silent failures, and no low-confidence data passed off as solid. Trend Scout correctly declined to round up the Phlebotomist pin despite a real listing ID (price conflict unresolved), correctly declined to count the cheese-making kit and falconry tee as hits on their respective scouted angles despite being real, URL-verified listings (both are off-target for the specific niche framing being tested), and was transparent about the `site:etsy.com` degradation materially constraining this pass. I'm accepting its findings as reported.\n\n**No `### Niches` table entries are added or restated this cycle.** All 155 tracked niches are unchanged; nothing from this cycle's discovery sweep produced a title+price+URL triple that clears the logging bar."
+    "summary": "**Scope decision: bounded Trend Scout-only partial recheck, not a full pipeline run, not a skip.** Per the scheduling note, I read `niche-tracker.md` in full first and confirmed no CEO Summary existed yet for 2026-12-14 (the last cycle, 115, was dated 2026-12-13) \u2014 not a duplicate run. I judged that re-running the standing method-exhausted leads (Network Admin mug, Phlebotomist pin, Roller derby, Calligraphy, Birdwatcher's 3rd category) with the identical WebSearch-only method would not meaningfully change anything \u2014 each has already been explicitly diagnosed as needing real API/page-fetch access, and 4 prior cycles (112-115) of fresh-angle sweeps and exhausted-lead repeats had already produced 0 new niches. A new calendar day still justified running Trend Scout, so I redirected that budget to another fresh 8-angle discovery sweep rather than a repeat pass, consistent with the precedent set in Cycle 115.\n\n**Review of Trend Scout's output:** no contradictions, no silent failures, and no low-confidence data passed off as solid. Trend Scout correctly caught and corrected my own delegation error (2 of my suggested candidate angles were already-tried duplicates) before spending search budget on them, correctly declined to round up the Mushroom forager and Zookeeper leads despite real listing IDs (price/title ambiguity unresolved), correctly declined to count the Farrier tool kit as a hit (physical product, not POD), and was transparent about both the `site:etsy.com` degradation and the new sandbox-proxy fetch block. I'm accepting its findings as reported.\n\n**No `### Niches` table entries are added or restated this cycle.** All 155 tracked niches are unchanged; nothing from this cycle's discovery sweep produced a title+price+URL triple that clears the logging bar."
   },
   "niches": [
     {
